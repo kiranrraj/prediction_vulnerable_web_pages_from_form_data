@@ -1,0 +1,80 @@
+{
+  "steps": [
+    {
+      "name": "pre_audit",
+      "started": 1768544080.9876704,
+      "stats": {
+        "items": 15
+      },
+      "outputs": [
+        "D:\\mca_main_projects\\final_report_graphics\\pre_consolidation_audit.csv"
+      ],
+      "ended": 1768544229.9009027,
+      "duration_sec": 148.913
+    },
+    {
+      "name": "ingest_pools",
+      "started": 1768544229.9040556,
+      "stats": {
+        "frontend_v": 7054,
+        "frontend_s": 4823,
+        "backend_v": 223211,
+        "backend_s": 194116
+      },
+      "outputs": [],
+      "ended": 1768544770.2401152,
+      "duration_sec": 540.336
+    },
+    {
+      "name": "resolve_collisions",
+      "started": 1768544770.241333,
+      "stats": {
+        "frontend_collisions_dropped": 3247,
+        "backend_collisions_removed_from_safe": 167061
+      },
+      "outputs": [],
+      "ended": 1768544770.6874084,
+      "duration_sec": 0.446
+    },
+    {
+      "name": "validate_pools",
+      "started": 1768544770.689312,
+      "stats": {
+        "frontend_v_clean": 3807,
+        "frontend_s_clean": 1576,
+        "backend_v_clean": 223157,
+        "backend_s_clean": 26526
+      },
+      "outputs": [],
+      "ended": 1768544770.913294,
+      "duration_sec": 0.224
+    },
+    {
+      "name": "augment_frontend_backend",
+      "started": 1768544770.9358432,
+      "stats": {
+        "backend_master_rows": 2000000,
+        "frontend_master_rows": 2000000
+      },
+      "outputs": [
+        "D:\\mca_main_projects\\datasets\\processed\\master_backend.csv",
+        "D:\\mca_main_projects\\datasets\\processed\\master_frontend.csv"
+      ],
+      "ended": 1768548513.7958677,
+      "duration_sec": 3742.86
+    },
+    {
+      "name": "reporting",
+      "started": 1768548513.7973917,
+      "stats": {},
+      "outputs": [
+        "D:\\mca_main_projects\\final_report_graphics\\pillar_counts.csv",
+        "D:\\mca_main_projects\\final_report_graphics\\report_manifest.json"
+      ],
+      "ended": 1768548513.8102093,
+      "duration_sec": 0.013
+    }
+  ],
+  "outputs": [],
+  "inputs": []
+}

@@ -1,0 +1,22 @@
+use admin;
+db.createUser(
+   {
+     user: "mongoAdmin",
+     pwd: "H3110@W0r1d@V3RY@Str0ng@",
+     roles: [
+        { role: "userAdminAnyDatabase", db: "admin" },
+        { role: "readWriteAnyDatabase", db: "admin" }
+     ]
+   }
+);
+
+use VulnPredictorDB;
+db.createUser(
+   {
+     user: "vulnscanner_user",
+     pwd: "Vu1n@Sc@nn3r@V3RY@Str0ng@",
+     roles: [
+        { role: "readWrite", db: "vulnerability_db" }
+     ]
+   }
+);

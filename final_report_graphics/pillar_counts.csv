@@ -1,0 +1,13 @@
+pillar,rows
+BigVul(parquet_rows),217007
+vulnerability_dataset.csv,200000
+normalized_all_dataset.csv,56911
+CVEFixes.csv,17149
+XSS_dataset.csv,13686
+secure_programming_dpo.jsonl,9312
+BenchmarkJava(java_files),2740
+code_vulnerabilities.csv,1000
+hf_vulnerability_dataset.csv,894
+train.csv,894
+juice_shop_frontend.csv,134
+webgoat_frontend_labeled.csv,55

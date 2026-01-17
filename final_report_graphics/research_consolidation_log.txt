@@ -1,0 +1,328 @@
+[2026-01-05 16:09:43] === RESEARCH WORKFLOW INITIATED ===
+[2026-01-05 16:09:43] --- STEP START: pre_audit ---
+[2026-01-05 16:11:40] [SAVED] Pre-audit report -> D:\mca_main_projects\final_report_graphics\pre_consolidation_audit.csv
+[2026-01-05 16:11:44] --- STEP END: pre_audit (120.856s) ---
+[2026-01-05 16:11:44] --- STEP START: ingest_pools ---
+[2026-01-05 16:11:44] [INGEST] code_vulnerabilities.csv: rows=1000 | front v=313 s=0 | back v=687 s=0
+[2026-01-05 16:11:44] [INGEST] hf_vulnerability_dataset.csv: rows=894 | front v=256 s=0 | back v=638 s=0
+[2026-01-05 16:11:44] [INGEST] juice_shop_frontend.csv: rows=134 | front v=106 s=28 | back v=0 s=0
+[2026-01-05 16:11:56] [INGEST] normalized_all_dataset.csv: rows=56911 | front v=5535 s=134 | back v=47335 s=3907
+[2026-01-05 16:12:00] [INGEST] secure_programming_dpo.jsonl: rows=9312 | front v=134 s=144 | back v=4522 s=4512
+[2026-01-05 16:12:00] [INGEST] train.csv: rows=894 | front v=256 s=0 | back v=638 s=0
+[2026-01-05 16:12:24] [INGEST] vulnerability_dataset.csv: rows=200000 | front v=26484 s=3666 | back v=73516 s=96331
+[2026-01-05 16:12:24] [INGEST] webgoat_frontend_labeled.csv: rows=55 | front v=51 s=4 | back v=0 s=0
+[2026-01-05 16:12:27] [INGEST] XSS_dataset.csv: rows=13686 | front v=1808 s=4047 | back v=5565 s=2150
+[2026-01-05 16:12:27] [INGEST_SUMMARY] Consolidated ingestion complete. rows_added=282886
+[2026-01-05 16:19:18] [INGEST] CVEFixes.csv: 17149 rows (front v=1458, front s=1529, back v=7206, back s=6954)
+[2026-01-05 16:19:19] [INGEST] BigVul test-00000-of-00001-d20b0e7149fa6eeb.parquet: rows=33050 (v=33050, s=33050)
+[2026-01-05 16:19:21] [INGEST] BigVul train-00000-of-00001-c6410a8bb202ca06.parquet: rows=150908 (v=150908, s=150908)
+[2026-01-05 16:19:22] [INGEST] BigVul validation-00000-of-00001-d21ad392180d1f79.parquet: rows=33049 (v=33049, s=33049)
+[2026-01-05 16:19:22] [INGEST_SUMMARY] BigVul total rows=217007, added v=217007, s=217007
+[2026-01-05 16:19:25] [INGEST] BenchmarkJava: java_files=2740 added v=1415 s=1325
+[2026-01-05 16:19:25] [POOL] frontend v=7054 s=4823 | backend v=223211 s=194116
+[2026-01-05 16:19:25] --- STEP END: ingest_pools (461.103s) ---
+[2026-01-05 16:19:25] --- STEP START: resolve_collisions ---
+[2026-01-05 16:19:25] [COLLISIONS] frontend dropped=3247 | backend removed_from_safe=167061
+[2026-01-05 16:19:25] --- STEP END: resolve_collisions (0.287s) ---
+[2026-01-05 16:19:25] --- STEP START: validate_pools ---
+[2026-01-05 16:19:25] --- STEP END: validate_pools (0.134s) ---
+[2026-01-05 16:19:25] --- STEP START: augment_frontend_backend ---
+[2026-01-05 16:19:25] [AUGMENT_BACKEND] rows=2000000 -> D:\mca_main_projects\datasets\processed\master_backend.csv
+[2026-01-05 16:21:33] [BACKEND_MASTER] 500000/2000000 (25.00%)
+[2026-01-05 16:22:51] [BACKEND_MASTER] 1000000/2000000 (50.00%)
+[2026-01-05 16:24:12] [BACKEND_MASTER] 1500000/2000000 (75.00%)
+[2026-01-05 16:25:31] [BACKEND_MASTER] 2000000/2000000 (100.00%)
+[2026-01-05 16:25:31] [AUGMENT_FRONTEND] rows=2000000 -> D:\mca_main_projects\datasets\processed\master_frontend.csv
+[2026-01-05 16:35:24] [FRONTEND_MASTER] 500000/2000000 (25.00%)
+[2026-01-05 16:46:45] [FRONTEND_MASTER] 1000000/2000000 (50.00%)
+[2026-01-05 17:00:00] [FRONTEND_MASTER] 1500000/2000000 (75.00%)
+[2026-01-05 17:12:34] [FRONTEND_MASTER] 2000000/2000000 (100.00%)
+[2026-01-05 17:12:35] [SAVED] Two master datasets created.
+[2026-01-05 17:12:35] --- STEP END: augment_frontend_backend (3189.662s) ---
+[2026-01-05 17:12:35] --- STEP START: reporting ---
+[2026-01-05 17:12:35] [SAVED] Pillar counts -> D:\mca_main_projects\final_report_graphics\pillar_counts.csv
+[2026-01-05 17:12:35] [SAVED] Report manifest -> D:\mca_main_projects\final_report_graphics\report_manifest.json
+[2026-01-05 17:12:35] --- STEP END: reporting (0.007s) ---
+[2026-01-05 17:12:35] [SAVED] Run summary -> D:\mca_main_projects\final_report_graphics\consolidation_run_summary.json
+[2026-01-05 17:12:35] === WORKFLOW COMPLETE ===
+[2026-01-05 17:39:39] === RESEARCH WORKFLOW INITIATED ===
+[2026-01-05 17:39:39] --- STEP START: pre_audit ---
+[2026-01-05 17:41:48] [SAVED] Pre-audit report -> D:\mca_main_projects\final_report_graphics\pre_consolidation_audit.csv
+[2026-01-05 17:41:49] --- STEP END: pre_audit (129.983s) ---
+[2026-01-05 17:41:49] --- STEP START: ingest_pools ---
+[2026-01-05 17:41:49] [INGEST] code_vulnerabilities.csv: rows=1000 | front v=313 s=0 | back v=687 s=0
+[2026-01-05 17:41:50] [INGEST] hf_vulnerability_dataset.csv: rows=894 | front v=256 s=0 | back v=638 s=0
+[2026-01-05 17:41:50] [INGEST] juice_shop_frontend.csv: rows=134 | front v=106 s=28 | back v=0 s=0
+[2026-01-05 17:42:00] [INGEST] normalized_all_dataset.csv: rows=56911 | front v=5535 s=134 | back v=47335 s=3907
+[2026-01-05 17:42:03] [INGEST] secure_programming_dpo.jsonl: rows=9312 | front v=134 s=144 | back v=4522 s=4512
+[2026-01-05 17:42:03] [INGEST] train.csv: rows=894 | front v=256 s=0 | back v=638 s=0
+[2026-01-05 17:42:25] [INGEST] vulnerability_dataset.csv: rows=200000 | front v=26484 s=3666 | back v=73516 s=96331
+[2026-01-05 17:42:25] [INGEST] webgoat_frontend_labeled.csv: rows=55 | front v=51 s=4 | back v=0 s=0
+[2026-01-05 17:42:27] [INGEST] XSS_dataset.csv: rows=13686 | front v=1808 s=4047 | back v=5565 s=2150
+[2026-01-05 17:42:27] [INGEST_SUMMARY] Consolidated ingestion complete. rows_added=282886
+[2026-01-05 17:49:03] [INGEST] CVEFixes.csv: 17149 rows (front v=1458, front s=1529, back v=7206, back s=6954)
+[2026-01-05 17:49:04] [INGEST] BigVul test-00000-of-00001-d20b0e7149fa6eeb.parquet: rows=33050 (v=33050, s=33050)
+[2026-01-05 17:49:06] [INGEST] BigVul train-00000-of-00001-c6410a8bb202ca06.parquet: rows=150908 (v=150908, s=150908)
+[2026-01-05 17:49:07] [INGEST] BigVul validation-00000-of-00001-d21ad392180d1f79.parquet: rows=33049 (v=33049, s=33049)
+[2026-01-05 17:49:07] [INGEST_SUMMARY] BigVul total rows=217007, added v=217007, s=217007
+[2026-01-05 17:49:09] [INGEST] BenchmarkJava: java_files=2740 added v=1415 s=1325
+[2026-01-05 17:49:09] [POOL] frontend v=7054 s=4823 | backend v=223211 s=194116
+[2026-01-05 17:49:09] --- STEP END: ingest_pools (439.581s) ---
+[2026-01-05 17:49:09] --- STEP START: resolve_collisions ---
+[2026-01-05 17:49:09] [COLLISIONS] frontend dropped=3247 | backend removed_from_safe=167061
+[2026-01-05 17:49:09] --- STEP END: resolve_collisions (0.246s) ---
+[2026-01-05 17:49:09] --- STEP START: validate_pools ---
+[2026-01-05 17:49:09] --- STEP END: validate_pools (0.164s) ---
+[2026-01-05 17:49:09] --- STEP START: augment_frontend_backend ---
+[2026-01-05 17:49:09] [AUGMENT_BACKEND] rows=2000000 -> D:\mca_main_projects\datasets\processed\master_backend.csv
+[2026-01-05 17:51:34] [BACKEND_MASTER] 500000/2000000 (25.00%)
+[2026-01-05 17:53:40] [BACKEND_MASTER] 1000000/2000000 (50.00%)
+[2026-01-05 17:55:22] [BACKEND_MASTER] 1500000/2000000 (75.00%)
+[2026-01-05 17:57:59] [BACKEND_MASTER] 2000000/2000000 (100.00%)
+[2026-01-05 17:58:00] [AUGMENT_FRONTEND] rows=2000000 -> D:\mca_main_projects\datasets\processed\master_frontend.csv
+[2026-01-05 18:12:13] [FRONTEND_MASTER] 500000/2000000 (25.00%)
+[2026-01-05 18:24:40] [FRONTEND_MASTER] 1000000/2000000 (50.00%)
+[2026-01-05 18:37:07] [FRONTEND_MASTER] 1500000/2000000 (75.00%)
+[2026-01-05 18:48:01] [FRONTEND_MASTER] 2000000/2000000 (100.00%)
+[2026-01-05 18:48:01] [SAVED] Two master datasets created.
+[2026-01-05 18:48:01] --- STEP END: augment_frontend_backend (3531.997s) ---
+[2026-01-05 18:48:01] --- STEP START: reporting ---
+[2026-01-05 18:48:01] [SAVED] Pillar counts -> D:\mca_main_projects\final_report_graphics\pillar_counts.csv
+[2026-01-05 18:48:01] [SAVED] Report manifest -> D:\mca_main_projects\final_report_graphics\report_manifest.json
+[2026-01-05 18:48:01] --- STEP END: reporting (0.008s) ---
+[2026-01-05 18:48:01] [SAVED] Run summary -> D:\mca_main_projects\final_report_graphics\consolidation_run_summary.json
+[2026-01-05 18:48:01] === WORKFLOW COMPLETE ===
+[2026-01-16 11:44:40] === RESEARCH WORKFLOW INITIATED ===
+[2026-01-16 11:44:40] --- STEP START: pre_audit ---
+[2026-01-16 11:47:07] [SAVED] Pre-audit report -> D:\mca_main_projects\final_report_graphics\pre_consolidation_audit.csv
+[2026-01-16 11:47:09] --- STEP END: pre_audit (148.913s) ---
+[2026-01-16 11:47:09] --- STEP START: ingest_pools ---
+[2026-01-16 11:47:10] [INGEST] code_vulnerabilities.csv: rows=1000 | front v=313 s=0 | back v=687 s=0
+[2026-01-16 11:47:10] [INGEST] hf_vulnerability_dataset.csv: rows=894 | front v=256 s=0 | back v=638 s=0
+[2026-01-16 11:47:10] [INGEST] juice_shop_frontend.csv: rows=134 | front v=106 s=28 | back v=0 s=0
+[2026-01-16 11:47:32] [INGEST] normalized_all_dataset.csv: rows=56911 | front v=5535 s=134 | back v=47335 s=3907
+[2026-01-16 11:47:36] [INGEST] secure_programming_dpo.jsonl: rows=9312 | front v=134 s=144 | back v=4522 s=4512
+[2026-01-16 11:47:36] [INGEST] train.csv: rows=894 | front v=256 s=0 | back v=638 s=0
+[2026-01-16 11:48:01] [INGEST] vulnerability_dataset.csv: rows=200000 | front v=26484 s=3666 | back v=73516 s=96331
+[2026-01-16 11:48:01] [INGEST] webgoat_frontend_labeled.csv: rows=55 | front v=51 s=4 | back v=0 s=0
+[2026-01-16 11:48:03] [INGEST] XSS_dataset.csv: rows=13686 | front v=1808 s=4047 | back v=5565 s=2150
+[2026-01-16 11:48:03] [INGEST_SUMMARY] Consolidated ingestion complete. rows_added=282886
+[2026-01-16 11:55:49] [INGEST] CVEFixes.csv: 17149 rows (front v=1458, front s=1529, back v=7206, back s=6954)
+[2026-01-16 11:56:03] [INGEST] BigVul test-00000-of-00001-d20b0e7149fa6eeb.parquet: rows=33050 (v=33050, s=33050)
+[2026-01-16 11:56:06] [INGEST] BigVul train-00000-of-00001-c6410a8bb202ca06.parquet: rows=150908 (v=150908, s=150908)
+[2026-01-16 11:56:07] [INGEST] BigVul validation-00000-of-00001-d21ad392180d1f79.parquet: rows=33049 (v=33049, s=33049)
+[2026-01-16 11:56:07] [INGEST_SUMMARY] BigVul total rows=217007, added v=217007, s=217007
+[2026-01-16 11:56:10] [INGEST] BenchmarkJava: java_files=2740 added v=1415 s=1325
+[2026-01-16 11:56:10] [POOL] frontend v=7054 s=4823 | backend v=223211 s=194116
+[2026-01-16 11:56:10] --- STEP END: ingest_pools (540.336s) ---
+[2026-01-16 11:56:10] --- STEP START: resolve_collisions ---
+[2026-01-16 11:56:10] [COLLISIONS] frontend dropped=3247 | backend removed_from_safe=167061
+[2026-01-16 11:56:10] --- STEP END: resolve_collisions (0.446s) ---
+[2026-01-16 11:56:10] --- STEP START: validate_pools ---
+[2026-01-16 11:56:10] --- STEP END: validate_pools (0.224s) ---
+[2026-01-16 11:56:10] --- STEP START: augment_frontend_backend ---
+[2026-01-16 11:56:10] [AUGMENT_BACKEND] rows=2000000 -> D:\mca_main_projects\datasets\processed\master_backend.csv
+[2026-01-16 11:58:21] [BACKEND_MASTER] 500000/2000000 (25.00%)
+[2026-01-16 12:00:31] [BACKEND_MASTER] 1000000/2000000 (50.00%)
+[2026-01-16 12:02:25] [BACKEND_MASTER] 1500000/2000000 (75.00%)
+[2026-01-16 12:04:25] [BACKEND_MASTER] 2000000/2000000 (100.00%)
+[2026-01-16 12:04:25] [AUGMENT_FRONTEND] rows=2000000 -> D:\mca_main_projects\datasets\processed\master_frontend.csv
+[2026-01-16 12:19:41] [FRONTEND_MASTER] 500000/2000000 (25.00%)
+[2026-01-16 12:33:32] [FRONTEND_MASTER] 1000000/2000000 (50.00%)
+[2026-01-16 12:46:36] [FRONTEND_MASTER] 1500000/2000000 (75.00%)
+[2026-01-16 12:58:32] [FRONTEND_MASTER] 2000000/2000000 (100.00%)
+[2026-01-16 12:58:33] [SAVED] Two master datasets created.
+[2026-01-16 12:58:33] --- STEP END: augment_frontend_backend (3742.86s) ---
+[2026-01-16 12:58:33] --- STEP START: reporting ---
+[2026-01-16 12:58:33] [SAVED] Pillar counts -> D:\mca_main_projects\final_report_graphics\pillar_counts.csv
+[2026-01-16 12:58:33] [SAVED] Report manifest -> D:\mca_main_projects\final_report_graphics\report_manifest.json
+[2026-01-16 12:58:33] --- STEP END: reporting (0.013s) ---
+[2026-01-16 12:58:33] [SAVED] Run summary -> D:\mca_main_projects\final_report_graphics\consolidation_run_summary.json
+[2026-01-16 12:58:33] === WORKFLOW COMPLETE ===
+[2026-01-16 20:20:51] === RESEARCH WORKFLOW INITIATED ===
+[2026-01-16 20:20:51] >>> START: PRE-CONSOLIDATION DATA AUDIT
+[2026-01-16 20:20:51]     Auditing OWASP Pillar at D:\mca_main_projects\datasets\BenchmarkJava\testcode ...
+[2026-01-16 20:20:51]     Auditing Big-Vul Pillar at D:\mca_main_projects\datasets\bigvul ...
+[2026-01-16 20:20:55]     Auditing Consolidated Pillar at D:\mca_main_projects\datasets\consolidated ...
+[2026-01-16 20:20:55] 
+             Pillar FileType                                           FileName              Rows             Cols  FileCount
+       OWASP Pillar    .java                                              (all) N/A (Source Code) 1 (Text Content)       2740
+     Big-Vul Pillar .parquet       test-00000-of-00001-d20b0e7149fa6eeb.parquet             33050               11          1
+     Big-Vul Pillar .parquet      train-00000-of-00001-c6410a8bb202ca06.parquet            150908               11          1
+     Big-Vul Pillar .parquet validation-00000-of-00001-d21ad392180d1f79.parquet             33049               11          1
+Consolidated Pillar     .csv                           code_vulnerabilities.csv              1000                4          1
+Consolidated Pillar     .csv                       hf_vulnerability_dataset.csv               894                4          1
+Consolidated Pillar     .csv                            juice_shop_frontend.csv              5928                5          1
+Consolidated Pillar     .csv                         normalized_all_dataset.csv            192429               11          1
+Consolidated Pillar     .csv                                          train.csv               894                4          1
+Consolidated Pillar     .csv                          vulnerability_dataset.csv            319846               11          1
+Consolidated Pillar     .csv                       webgoat_frontend_labeled.csv             14117                5          1
+Consolidated Pillar     .csv                                    XSS_dataset.csv             13686                3          1
+[2026-01-16 20:20:55]     [SAVED] Pre-audit report -> D:\mca_main_projects\final_report_graphics\pre_consolidation_audit.csv
+[2026-01-16 20:20:55] <<< END: PRE-CONSOLIDATION DATA AUDIT
+[2026-01-16 20:20:55] >>> START: MULTIMODAL DATA AUDIT & INGESTION
+[2026-01-16 20:20:55]     Processing Pillar 1: OWASP Benchmark...
+[2026-01-16 20:20:57]     [COMPLETE] OWASP: 1415V / 1325S
+[2026-01-16 20:20:57]     Processing Pillar 2: Big-Vul (CVE Patches)...
+[2026-01-16 20:21:01]     [COMPLETE] Big-Vul: 217007V / 217007S integrated from parquet files
+[2026-01-16 20:21:01]     Processing Pillar 3: Juice Shop Frontend Snippets...
+[2026-01-16 20:22:04] === RESEARCH WORKFLOW INITIATED ===
+[2026-01-16 20:22:04] >>> START: PRE-CONSOLIDATION DATA AUDIT
+[2026-01-16 20:22:04]     Auditing OWASP Pillar at D:\mca_main_projects\datasets\BenchmarkJava\testcode ...
+[2026-01-16 20:22:04]     Auditing Big-Vul Pillar at D:\mca_main_projects\datasets\bigvul ...
+[2026-01-16 20:22:05]     Auditing Consolidated Pillar at D:\mca_main_projects\datasets\consolidated ...
+[2026-01-16 20:22:05] 
+             Pillar FileType                                           FileName              Rows             Cols  FileCount
+       OWASP Pillar    .java                                              (all) N/A (Source Code) 1 (Text Content)       2740
+     Big-Vul Pillar .parquet       test-00000-of-00001-d20b0e7149fa6eeb.parquet             33050               11          1
+     Big-Vul Pillar .parquet      train-00000-of-00001-c6410a8bb202ca06.parquet            150908               11          1
+     Big-Vul Pillar .parquet validation-00000-of-00001-d21ad392180d1f79.parquet             33049               11          1
+Consolidated Pillar     .csv                           code_vulnerabilities.csv              1000                4          1
+Consolidated Pillar     .csv                       hf_vulnerability_dataset.csv               894                4          1
+Consolidated Pillar     .csv                            juice_shop_frontend.csv              5928                5          1
+Consolidated Pillar     .csv                         normalized_all_dataset.csv            192429               11          1
+Consolidated Pillar     .csv                                          train.csv               894                4          1
+Consolidated Pillar     .csv                          vulnerability_dataset.csv            319846               11          1
+Consolidated Pillar     .csv                       webgoat_frontend_labeled.csv             14117                5          1
+Consolidated Pillar     .csv                                    XSS_dataset.csv             13686                3          1
+[2026-01-16 20:22:05]     [SAVED] Pre-audit report -> D:\mca_main_projects\final_report_graphics\pre_consolidation_audit.csv
+[2026-01-16 20:22:05] <<< END: PRE-CONSOLIDATION DATA AUDIT
+[2026-01-16 20:22:05] >>> START: MULTIMODAL DATA AUDIT & INGESTION
+[2026-01-16 20:22:05]     Processing Pillar 1: OWASP Benchmark...
+[2026-01-16 20:22:05]     [COMPLETE] OWASP: 1415V / 1325S
+[2026-01-16 20:22:05]     Processing Pillar 2: Big-Vul (CVE Patches)...
+[2026-01-16 20:22:09]     [COMPLETE] Big-Vul: 217007V / 217007S integrated from parquet files
+[2026-01-16 20:22:09]     Processing Pillar 3: Consolidated CSVs...
+[2026-01-16 20:22:09]     [INGEST] Consolidated (vulnerable-only) from code_vulnerabilities.csv: 1000V / 0S
+[2026-01-16 20:22:09]     [INGEST] Consolidated (vulnerable-only) from hf_vulnerability_dataset.csv: 894V / 0S
+[2026-01-16 20:22:09]     [INGEST] Consolidated (code_label) from juice_shop_frontend.csv: 106V / 28S
+[2026-01-16 20:22:12]     [INGEST] Consolidated (code_label) from normalized_all_dataset.csv: 52870V / 4041S
+[2026-01-16 20:22:12]     [INGEST] Consolidated (vulnerable-only) from train.csv: 894V / 0S
+[2026-01-16 20:22:22]     [INGEST] Consolidated (code_label) from vulnerability_dataset.csv: 100000V / 100000S
+[2026-01-16 20:22:22]     [INGEST] Consolidated (code_label) from webgoat_frontend_labeled.csv: 51V / 4S
+[2026-01-16 20:22:22]     [INGEST] Consolidated (code_label) from XSS_dataset.csv: 7373V / 6313S
+[2026-01-16 20:22:22]     [COMPLETE] Consolidated: 163188V / 110386S samples integrated
+[2026-01-16 20:22:22] [SAVED] File-level ingestion report -> D:\mca_main_projects\final_report_graphics\file_ingestion_report.csv
+[2026-01-16 20:22:22] <<< END: MULTIMODAL DATA AUDIT & INGESTION
+[2026-01-16 20:22:22] [WARNING] Label collisions found: 169,891. Removing from both pools.
+[2026-01-16 20:22:22] [SAVED] Collision report -> D:\mca_main_projects\final_report_graphics\label_collision_count.txt
+[2026-01-16 20:22:22] STATISTICS: Unique Pool Ready -> 49946 Vulnerable / 17517 Secure
+[2026-01-16 20:22:22] [SAVED] Pillar statistics -> D:\mca_main_projects\final_report_graphics\pillar_stats.csv
+[2026-01-16 20:22:22] [SAVED] Pool quality report -> D:\mca_main_projects\final_report_graphics\pool_quality_report.csv
+[2026-01-16 20:22:22] >>> START: DATA AUGMENTATION (5000000 samples)
+[2026-01-16 20:23:01]     Augmentation Progress: 100000/5000000 (2.00%)
+[2026-01-16 20:23:33]     Augmentation Progress: 200000/5000000 (4.00%)
+[2026-01-16 20:24:11]     Augmentation Progress: 300000/5000000 (6.00%)
+[2026-01-16 20:24:47]     Augmentation Progress: 400000/5000000 (8.00%)
+[2026-01-16 20:25:21]     Augmentation Progress: 500000/5000000 (10.00%)
+[2026-01-16 20:25:45]     Augmentation Progress: 600000/5000000 (12.00%)
+[2026-01-16 20:26:11]     Augmentation Progress: 700000/5000000 (14.00%)
+[2026-01-16 20:26:35]     Augmentation Progress: 800000/5000000 (16.00%)
+[2026-01-16 20:27:02]     Augmentation Progress: 900000/5000000 (18.00%)
+[2026-01-16 20:27:35]     Augmentation Progress: 1000000/5000000 (20.00%)
+[2026-01-16 20:28:05]     Augmentation Progress: 1100000/5000000 (22.00%)
+[2026-01-16 20:28:31]     Augmentation Progress: 1200000/5000000 (24.00%)
+[2026-01-16 20:29:00]     Augmentation Progress: 1300000/5000000 (26.00%)
+[2026-01-16 20:29:26]     Augmentation Progress: 1400000/5000000 (28.00%)
+[2026-01-16 20:29:51]     Augmentation Progress: 1500000/5000000 (30.00%)
+[2026-01-16 20:30:21]     Augmentation Progress: 1600000/5000000 (32.00%)
+[2026-01-16 20:30:51]     Augmentation Progress: 1700000/5000000 (34.00%)
+[2026-01-16 20:31:14]     Augmentation Progress: 1800000/5000000 (36.00%)
+[2026-01-16 20:31:42]     Augmentation Progress: 1900000/5000000 (38.00%)
+[2026-01-16 20:32:09]     Augmentation Progress: 2000000/5000000 (40.00%)
+[2026-01-16 20:32:34]     Augmentation Progress: 2100000/5000000 (42.00%)
+[2026-01-16 20:32:57]     Augmentation Progress: 2200000/5000000 (44.00%)
+[2026-01-16 20:33:31]     Augmentation Progress: 2300000/5000000 (46.00%)
+[2026-01-16 20:34:06]     Augmentation Progress: 2400000/5000000 (48.00%)
+[2026-01-16 20:34:30]     Augmentation Progress: 2500000/5000000 (50.00%)
+[2026-01-16 20:35:01]     Augmentation Progress: 2600000/5000000 (52.00%)
+[2026-01-16 20:35:41]     Augmentation Progress: 2700000/5000000 (54.00%)
+[2026-01-16 20:36:25]     Augmentation Progress: 2800000/5000000 (56.00%)
+[2026-01-16 20:36:48]     Augmentation Progress: 2900000/5000000 (58.00%)
+[2026-01-16 20:37:57] === RESEARCH WORKFLOW INITIATED ===
+[2026-01-16 20:37:57] >>> START: PRE-CONSOLIDATION DATA AUDIT
+[2026-01-16 20:37:57]     Auditing OWASP Pillar at D:\mca_main_projects\datasets\BenchmarkJava\testcode ...
+[2026-01-16 20:37:57]     Auditing Big-Vul Pillar at D:\mca_main_projects\datasets\bigvul ...
+[2026-01-16 20:37:58]     Auditing Consolidated Pillar at D:\mca_main_projects\datasets\consolidated ...
+[2026-01-16 20:37:59] 
+             Pillar FileType                                           FileName              Rows             Cols  FileCount
+       OWASP Pillar    .java                                              (all) N/A (Source Code) 1 (Text Content)       2740
+     Big-Vul Pillar .parquet       test-00000-of-00001-d20b0e7149fa6eeb.parquet             33050               11          1
+     Big-Vul Pillar .parquet      train-00000-of-00001-c6410a8bb202ca06.parquet            150908               11          1
+     Big-Vul Pillar .parquet validation-00000-of-00001-d21ad392180d1f79.parquet             33049               11          1
+Consolidated Pillar     .csv                           code_vulnerabilities.csv              1000                4          1
+Consolidated Pillar     .csv                       hf_vulnerability_dataset.csv               894                4          1
+Consolidated Pillar     .csv                            juice_shop_frontend.csv              5928                5          1
+Consolidated Pillar     .csv                         normalized_all_dataset.csv            192429               11          1
+Consolidated Pillar     .csv                                          train.csv               894                4          1
+Consolidated Pillar     .csv                          vulnerability_dataset.csv            319846               11          1
+Consolidated Pillar     .csv                       webgoat_frontend_labeled.csv             14117                5          1
+Consolidated Pillar     .csv                                    XSS_dataset.csv             13686                3          1
+[2026-01-16 20:37:59]     [SAVED] Pre-audit report -> D:\mca_main_projects\final_report_graphics\pre_consolidation_audit.csv
+[2026-01-16 20:37:59] <<< END: PRE-CONSOLIDATION DATA AUDIT
+[2026-01-16 20:37:59] >>> START: MULTIMODAL DATA AUDIT & INGESTION
+[2026-01-16 20:37:59]     Processing Pillar 1: OWASP Benchmark...
+[2026-01-16 20:37:59]     [COMPLETE] OWASP: 1415V / 1325S
+[2026-01-16 20:37:59]     Processing Pillar 2: Big-Vul (CVE Patches)...
+[2026-01-16 20:38:03]     [COMPLETE] Big-Vul: 217007V / 217007S integrated from parquet files
+[2026-01-16 20:38:03]     Processing Pillar 3: Consolidated CSVs...
+[2026-01-16 20:38:03]     [INGEST] Consolidated (vulnerable-only) from code_vulnerabilities.csv: 1000V / 0S
+[2026-01-16 20:38:03]     [INGEST] Consolidated (vulnerable-only) from hf_vulnerability_dataset.csv: 894V / 0S
+[2026-01-16 20:38:03]     [INGEST] Consolidated (code_label) from juice_shop_frontend.csv: 106V / 28S
+[2026-01-16 20:38:08]     [INGEST] Consolidated (code_label) from normalized_all_dataset.csv: 52870V / 4041S
+[2026-01-16 20:38:08]     [INGEST] Consolidated (vulnerable-only) from train.csv: 894V / 0S
+[2026-01-16 20:38:26]     [INGEST] Consolidated (code_label) from vulnerability_dataset.csv: 100000V / 100000S
+[2026-01-16 20:38:26]     [INGEST] Consolidated (code_label) from webgoat_frontend_labeled.csv: 51V / 4S
+[2026-01-16 20:38:28]     [INGEST] Consolidated (code_label) from XSS_dataset.csv: 7373V / 6313S
+[2026-01-16 20:38:28]     [COMPLETE] Consolidated: 163188V / 110386S samples integrated
+[2026-01-16 20:38:28] [SAVED] File-level ingestion report -> D:\mca_main_projects\final_report_graphics\file_ingestion_report.csv
+[2026-01-16 20:38:28] <<< END: MULTIMODAL DATA AUDIT & INGESTION
+[2026-01-16 20:38:28] [WARNING] Label collisions found: 169,891. Removing from both pools.
+[2026-01-16 20:38:28] [SAVED] Collision report -> D:\mca_main_projects\final_report_graphics\label_collision_count.txt
+[2026-01-16 20:38:28] STATISTICS: Unique Pool Ready -> 49946 Vulnerable / 17517 Secure
+[2026-01-16 20:38:28] [SAVED] Pillar statistics -> D:\mca_main_projects\final_report_graphics\pillar_stats.csv
+[2026-01-16 20:38:28] [SAVED] Pool quality report -> D:\mca_main_projects\final_report_graphics\pool_quality_report.csv
+[2026-01-16 20:38:28] >>> START: DATA AUGMENTATION (2000000 samples)
+[2026-01-16 20:39:02]     Augmentation Progress: 100000/2000000 (5.00%)
+[2026-01-16 20:39:28]     Augmentation Progress: 200000/2000000 (10.00%)
+[2026-01-16 20:39:54]     Augmentation Progress: 300000/2000000 (15.00%)
+[2026-01-16 20:40:19]     Augmentation Progress: 400000/2000000 (20.00%)
+[2026-01-16 20:40:45]     Augmentation Progress: 500000/2000000 (25.00%)
+[2026-01-16 20:41:12]     Augmentation Progress: 600000/2000000 (30.00%)
+[2026-01-16 20:41:46]     Augmentation Progress: 700000/2000000 (35.00%)
+[2026-01-16 20:42:19]     Augmentation Progress: 800000/2000000 (40.00%)
+[2026-01-16 20:42:43]     Augmentation Progress: 900000/2000000 (45.00%)
+[2026-01-16 20:43:08]     Augmentation Progress: 1000000/2000000 (50.00%)
+[2026-01-16 20:43:37]     Augmentation Progress: 1100000/2000000 (55.00%)
+[2026-01-16 20:44:02]     Augmentation Progress: 1200000/2000000 (60.00%)
+[2026-01-16 20:44:29]     Augmentation Progress: 1300000/2000000 (65.00%)
+[2026-01-16 20:44:53]     Augmentation Progress: 1400000/2000000 (70.00%)
+[2026-01-16 20:45:18]     Augmentation Progress: 1500000/2000000 (75.00%)
+[2026-01-16 20:45:43]     Augmentation Progress: 1600000/2000000 (80.00%)
+[2026-01-16 20:46:13]     Augmentation Progress: 1700000/2000000 (85.00%)
+[2026-01-16 20:46:38]     Augmentation Progress: 1800000/2000000 (90.00%)
+[2026-01-16 20:47:02]     Augmentation Progress: 1900000/2000000 (95.00%)
+[2026-01-16 20:47:29]     Augmentation Progress: 2000000/2000000 (100.00%)
+[2026-01-16 20:47:29] <<< END: DATA AUGMENTATION
+[2026-01-16 20:47:29] >>> START: REPORT GRAPHICS & STATISTICS GENERATION
+[2026-01-16 20:47:29] [SAVED] Sample quality report -> D:\mca_main_projects\final_report_graphics\sample_quality_report.csv
+[2026-01-16 20:47:29] [SAVED] Class distribution (sample batch) -> D:\mca_main_projects\final_report_graphics\class_distribution_sample.csv
+[2026-01-16 20:47:33] [SAVED] Correlation matrix -> D:\mca_main_projects\final_report_graphics\feature_correlation_matrix.csv
+[2026-01-16 20:47:34] [SAVED] Numeric feature descriptive stats by class -> D:\mca_main_projects\final_report_graphics\numeric_feature_descriptive_stats_by_class.csv
+[2026-01-16 20:47:34] <<< END: REPORT GRAPHICS & STATISTICS GENERATION
+[2026-01-16 20:47:34] === WORKFLOW COMPLETE | TOTAL TIME: 9.62 MINS ===
+[2026-01-17 11:52:34] === RESEARCH WORKFLOW INITIATED ===
+[2026-01-17 11:52:34] --- STEP START: pre_audit ---
+[2026-01-17 11:54:42] [SAVED] Pre-audit report -> D:\mca_main_projects\final_report_graphics\pre_consolidation_audit.csv
+[2026-01-17 11:54:45] --- STEP END: pre_audit (130.775s) ---
+[2026-01-17 11:54:45] --- STEP START: ingest_pools ---
+[2026-01-17 11:54:45] [INGEST] code_vulnerabilities.csv: rows=1000 | front v=313 s=0 | back v=687 s=0
+[2026-01-17 11:54:46] [INGEST] hf_vulnerability_dataset.csv: rows=894 | front v=256 s=0 | back v=638 s=0
+[2026-01-17 11:54:46] [INGEST] juice_shop_frontend.csv: rows=134 | front v=106 s=28 | back v=0 s=0
+[2026-01-17 11:55:16] [INGEST] normalized_all_dataset.csv: rows=56911 | front v=5535 s=134 | back v=47335 s=3907
+[2026-01-17 11:55:24] [INGEST] secure_programming_dpo.jsonl: rows=9312 | front v=134 s=144 | back v=4522 s=4512
+[2026-01-17 11:55:24] [INGEST] train.csv: rows=894 | front v=256 s=0 | back v=638 s=0
+[2026-01-17 11:56:09] [INGEST] vulnerability_dataset.csv: rows=200000 | front v=26484 s=3666 | back v=73516 s=96331
+[2026-01-17 11:56:09] [INGEST] webgoat_frontend_labeled.csv: rows=55 | front v=51 s=4 | back v=0 s=0
+[2026-01-17 11:56:12] [INGEST] XSS_dataset.csv: rows=13686 | front v=1808 s=4047 | back v=5565 s=2150
+[2026-01-17 11:56:12] [INGEST_SUMMARY] Consolidated ingestion complete. rows_added=282886

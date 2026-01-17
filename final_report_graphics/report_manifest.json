@@ -1,0 +1,5 @@
+{
+  "frontend_master": "D:\\mca_main_projects\\datasets\\processed\\master_frontend.csv",
+  "backend_master": "D:\\mca_main_projects\\datasets\\processed\\master_backend.csv",
+  "reports_dir": "D:\\mca_main_projects\\final_report_graphics"
+}

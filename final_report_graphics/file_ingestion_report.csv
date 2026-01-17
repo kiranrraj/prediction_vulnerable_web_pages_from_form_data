@@ -1,0 +1,9 @@
+Pillar,FileName,Status,Rows,Cols,Mode,V_Added,S_Added,Notes
+Consolidated,code_vulnerabilities.csv,INGESTED,1000,4,vulnerable_only,1000,0,Used column=Code Snippet; schema lacks safe samples/labels.
+Consolidated,hf_vulnerability_dataset.csv,INGESTED,894,4,vulnerable_only,894,0,Used column=insecure_code; dataset lacks explicit secure labels.
+Consolidated,juice_shop_frontend.csv,INGESTED,134,5,code_label,106,28,"code=text, label=label, valid_labels=134"
+Consolidated,normalized_all_dataset.csv,INGESTED,56911,11,code_label,52870,4041,"code=raw_text, label=label, valid_labels=56911"
+Consolidated,train.csv,INGESTED,894,4,vulnerable_only,894,0,Used column=insecure_code; dataset lacks explicit secure labels.
+Consolidated,vulnerability_dataset.csv,INGESTED,200000,11,code_label,100000,100000,"code=raw_text, label=label, valid_labels=200000"
+Consolidated,webgoat_frontend_labeled.csv,INGESTED,55,5,code_label,51,4,"code=text, label=label, valid_labels=55"
+Consolidated,XSS_dataset.csv,INGESTED,13686,3,code_label,7373,6313,"code=Sentence, label=Label, valid_labels=13686"

@@ -1,0 +1,40 @@
+[2026-01-05 18:48:13] INIT TRAINING | domain=frontend | model=all
+[2026-01-05 18:48:13] MASTER PATH: D:\mca_main_projects\datasets\processed\master_frontend.csv
+[2026-01-05 18:52:18] TRAINING: Logistic_Regression
+[2026-01-05 18:54:59] [SAVED] Model -> D:\mca_main_projects\saved_models\frontend\frontend_logistic_regression_model.joblib
+[2026-01-05 18:54:59] TRAINING: Random_Forest
+[2026-01-05 19:00:27] [SAVED] Model -> D:\mca_main_projects\saved_models\frontend\frontend_random_forest_model.joblib
+[2026-01-05 19:00:27] TRAINING: Extra_Trees
+[2026-01-05 19:08:37] [SAVED] Model -> D:\mca_main_projects\saved_models\frontend\frontend_extra_trees_model.joblib
+[2026-01-05 19:08:37] TRAINING: Linear_SVM
+[2026-01-05 19:56:03] [SAVED] Model -> D:\mca_main_projects\saved_models\frontend\frontend_linear_svm_model.joblib
+[2026-01-05 19:56:03] TRAINING: XGBoost
+[2026-01-05 19:57:02] [SAVED] Model -> D:\mca_main_projects\saved_models\frontend\frontend_xgboost_model.joblib
+[2026-01-05 19:57:02] [SAVED] Summary CSV -> D:\mca_main_projects\final_report_graphics\frontend\final_research_summary_frontend.csv
+[2026-01-05 19:57:02] [SAVED] Accuracy comparison graph -> D:\mca_main_projects\final_report_graphics\frontend\accuracy_comparison_frontend.png
+[2026-01-05 19:57:03] [SAVED] Precision comparison graph -> D:\mca_main_projects\final_report_graphics\frontend\precision_comparison_frontend.png
+[2026-01-05 19:57:03] [SAVED] Recall comparison graph -> D:\mca_main_projects\final_report_graphics\frontend\recall_comparison_frontend.png
+[2026-01-05 19:57:04] [SAVED] F1_Score comparison graph -> D:\mca_main_projects\final_report_graphics\frontend\f1_score_comparison_frontend.png
+[2026-01-05 19:57:04] [SAVED] AUC comparison graph -> D:\mca_main_projects\final_report_graphics\frontend\auc_comparison_frontend.png
+[2026-01-05 19:57:04] BEST MODEL: XGBoost
+[2026-01-05 19:57:04] --- WORKFLOW COMPLETE ---
+[2026-01-16 12:59:21] INIT TRAINING | domain=frontend | model=all
+[2026-01-16 12:59:21] MASTER PATH: D:\mca_main_projects\datasets\processed\master_frontend.csv
+[2026-01-16 13:06:11] TRAINING: Logistic_Regression
+[2026-01-16 13:09:21] [SAVED] Model -> D:\mca_main_projects\saved_models\frontend\frontend_logistic_regression_model.joblib
+[2026-01-16 13:09:21] TRAINING: Random_Forest
+[2026-01-16 13:15:31] [SAVED] Model -> D:\mca_main_projects\saved_models\frontend\frontend_random_forest_model.joblib
+[2026-01-16 13:15:31] TRAINING: Extra_Trees
+[2026-01-16 13:24:52] [SAVED] Model -> D:\mca_main_projects\saved_models\frontend\frontend_extra_trees_model.joblib
+[2026-01-16 13:24:52] TRAINING: Linear_SVM
+[2026-01-16 14:11:47] [SAVED] Model -> D:\mca_main_projects\saved_models\frontend\frontend_linear_svm_model.joblib
+[2026-01-16 14:11:47] TRAINING: XGBoost
+[2026-01-16 14:12:52] [SAVED] Model -> D:\mca_main_projects\saved_models\frontend\frontend_xgboost_model.joblib
+[2026-01-16 14:12:52] [SAVED] Summary CSV -> D:\mca_main_projects\final_report_graphics\frontend\final_research_summary_frontend.csv
+[2026-01-16 14:12:53] [SAVED] Accuracy comparison graph -> D:\mca_main_projects\final_report_graphics\frontend\accuracy_comparison_frontend.png
+[2026-01-16 14:12:53] [SAVED] Precision comparison graph -> D:\mca_main_projects\final_report_graphics\frontend\precision_comparison_frontend.png
+[2026-01-16 14:12:53] [SAVED] Recall comparison graph -> D:\mca_main_projects\final_report_graphics\frontend\recall_comparison_frontend.png
+[2026-01-16 14:12:54] [SAVED] F1_Score comparison graph -> D:\mca_main_projects\final_report_graphics\frontend\f1_score_comparison_frontend.png
+[2026-01-16 14:12:54] [SAVED] AUC comparison graph -> D:\mca_main_projects\final_report_graphics\frontend\auc_comparison_frontend.png
+[2026-01-16 14:12:54] BEST MODEL: Extra_Trees
+[2026-01-16 14:12:54] --- WORKFLOW COMPLETE ---

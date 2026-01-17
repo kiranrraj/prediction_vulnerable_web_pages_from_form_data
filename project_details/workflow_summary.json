@@ -1,0 +1,152 @@
+{
+  "pipeline_started_at": "2026-01-16 11:44:35",
+  "pipeline_ended_at": "2026-01-16 14:58:05",
+  "pipeline_duration_seconds": 11609.67,
+  "steps_total": 3,
+  "steps_success": 2,
+  "steps_failed": 1,
+  "log_file": "D:\\mca_main_projects\\project_details\\workflow_log.txt",
+  "summary_json": "D:\\mca_main_projects\\project_details\\workflow_summary.json",
+  "run_domain": "all",
+  "run_model": "all",
+  "train_rows": "2000000",
+  "test_size": "0.2",
+  "steps": [
+    {
+      "label": "Consolidation: Build Master Dataset",
+      "script": "D:\\mca_main_projects\\scripts\\consolidate\\consolidation.py",
+      "args": [],
+      "started_at": "2026-01-16 11:44:35",
+      "ended_at": "2026-01-16 12:58:36",
+      "duration_seconds": 4440.203,
+      "status": "SUCCESS",
+      "return_code": 0,
+      "expected_outputs": [
+        "D:\\mca_main_projects\\datasets\\processed\\master_frontend.csv",
+        "D:\\mca_main_projects\\datasets\\processed\\master_backend.csv"
+      ],
+      "outputs_found": [
+        {
+          "path": "D:\\mca_main_projects\\datasets\\processed\\master_frontend.csv",
+          "exists": true,
+          "size_bytes": 31340122921,
+          "modified_time": "2026-01-16 12:58:32"
+        },
+        {
+          "path": "D:\\mca_main_projects\\datasets\\processed\\master_backend.csv",
+          "exists": true,
+          "size_bytes": 13907008214,
+          "modified_time": "2026-01-16 12:04:25"
+        }
+      ]
+    },
+    {
+      "label": "Training Models: frontend",
+      "script": "D:\\mca_main_projects\\scripts\\train_consolidated.py",
+      "args": [
+        "--domain",
+        "frontend",
+        "--model",
+        "all",
+        "--rows",
+        "2000000",
+        "--test-size",
+        "0.2"
+      ],
+      "started_at": "2026-01-16 12:58:36",
+      "ended_at": "2026-01-16 14:13:07",
+      "duration_seconds": 4471.727,
+      "status": "SUCCESS",
+      "return_code": 0,
+      "expected_outputs": [
+        "D:\\mca_main_projects\\saved_models\\frontend\\frontend_logistic_regression_model.joblib",
+        "D:\\mca_main_projects\\saved_models\\frontend\\frontend_random_forest_model.joblib",
+        "D:\\mca_main_projects\\saved_models\\frontend\\frontend_extra_trees_model.joblib",
+        "D:\\mca_main_projects\\saved_models\\frontend\\frontend_linear_svm_model.joblib",
+        "D:\\mca_main_projects\\saved_models\\frontend\\frontend_xgboost_model.joblib"
+      ],
+      "outputs_found": [
+        {
+          "path": "D:\\mca_main_projects\\saved_models\\frontend\\frontend_logistic_regression_model.joblib",
+          "exists": true,
+          "size_bytes": 523553,
+          "modified_time": "2026-01-16 13:09:21"
+        },
+        {
+          "path": "D:\\mca_main_projects\\saved_models\\frontend\\frontend_random_forest_model.joblib",
+          "exists": true,
+          "size_bytes": 3496866,
+          "modified_time": "2026-01-16 13:15:31"
+        },
+        {
+          "path": "D:\\mca_main_projects\\saved_models\\frontend\\frontend_extra_trees_model.joblib",
+          "exists": true,
+          "size_bytes": 4465186,
+          "modified_time": "2026-01-16 13:24:52"
+        },
+        {
+          "path": "D:\\mca_main_projects\\saved_models\\frontend\\frontend_linear_svm_model.joblib",
+          "exists": true,
+          "size_bytes": 685262,
+          "modified_time": "2026-01-16 14:11:47"
+        },
+        {
+          "path": "D:\\mca_main_projects\\saved_models\\frontend\\frontend_xgboost_model.joblib",
+          "exists": true,
+          "size_bytes": 604490,
+          "modified_time": "2026-01-16 14:12:52"
+        }
+      ]
+    },
+    {
+      "label": "Training Models: backend",
+      "script": "D:\\mca_main_projects\\scripts\\train_consolidated.py",
+      "args": [
+        "--domain",
+        "backend",
+        "--model",
+        "all",
+        "--rows",
+        "2000000",
+        "--test-size",
+        "0.2"
+      ],
+      "started_at": "2026-01-16 14:13:07",
+      "ended_at": "2026-01-16 14:58:05",
+      "duration_seconds": 2697.707,
+      "status": "FAILED",
+      "return_code": 1,
+      "expected_outputs": [
+        "D:\\mca_main_projects\\saved_models\\backend\\backend_logistic_regression_model.joblib",
+        "D:\\mca_main_projects\\saved_models\\backend\\backend_random_forest_model.joblib",
+        "D:\\mca_main_projects\\saved_models\\backend\\backend_extra_trees_model.joblib",
+        "D:\\mca_main_projects\\saved_models\\backend\\backend_linear_svm_model.joblib",
+        "D:\\mca_main_projects\\saved_models\\backend\\backend_xgboost_model.joblib"
+      ],
+      "outputs_found": [
+        {
+          "path": "D:\\mca_main_projects\\saved_models\\backend\\backend_logistic_regression_model.joblib",
+          "exists": true,
+          "size_bytes": 468545,
+          "modified_time": "2026-01-05 21:07:20"
+        },
+        {
+          "path": "D:\\mca_main_projects\\saved_models\\backend\\backend_random_forest_model.joblib",
+          "exists": false
+        },
+        {
+          "path": "D:\\mca_main_projects\\saved_models\\backend\\backend_extra_trees_model.joblib",
+          "exists": false
+        },
+        {
+          "path": "D:\\mca_main_projects\\saved_models\\backend\\backend_linear_svm_model.joblib",
+          "exists": false
+        },
+        {
+          "path": "D:\\mca_main_projects\\saved_models\\backend\\backend_xgboost_model.joblib",
+          "exists": false
+        }
+      ]
+    }
+  ]
+}

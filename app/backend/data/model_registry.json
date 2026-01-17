@@ -1,0 +1,62 @@
+[
+  {
+    "id": "frontend_xgboost_model",
+    "name": "frontend_xgboost_model",
+    "scope": "frontend",
+    "filename": "frontend_xgboost_model.joblib",
+    "path": "D:\\mca_main_projects\\saved_models\\frontend\\frontend_xgboost_model.joblib",
+    "algorithm": "XGBoost",
+    "size_kb": 590.32,
+    "trainedAt": "2026-01-16T08:42:52.618381+00:00"
+  },
+  {
+    "id": "frontend_linear_svm_model",
+    "name": "frontend_linear_svm_model",
+    "scope": "frontend",
+    "filename": "frontend_linear_svm_model.joblib",
+    "path": "D:\\mca_main_projects\\saved_models\\frontend\\frontend_linear_svm_model.joblib",
+    "algorithm": "Linear SVM",
+    "size_kb": 669.2,
+    "trainedAt": "2026-01-16T08:41:47.531663+00:00"
+  },
+  {
+    "id": "frontend_extra_trees_model",
+    "name": "frontend_extra_trees_model",
+    "scope": "frontend",
+    "filename": "frontend_extra_trees_model.joblib",
+    "path": "D:\\mca_main_projects\\saved_models\\frontend\\frontend_extra_trees_model.joblib",
+    "algorithm": "Unknown",
+    "size_kb": 4360.53,
+    "trainedAt": "2026-01-16T07:54:52.932844+00:00"
+  },
+  {
+    "id": "frontend_random_forest_model",
+    "name": "frontend_random_forest_model",
+    "scope": "frontend",
+    "filename": "frontend_random_forest_model.joblib",
+    "path": "D:\\mca_main_projects\\saved_models\\frontend\\frontend_random_forest_model.joblib",
+    "algorithm": "Random Forest",
+    "size_kb": 3414.91,
+    "trainedAt": "2026-01-16T07:45:31.713140+00:00"
+  },
+  {
+    "id": "frontend_logistic_regression_model",
+    "name": "frontend_logistic_regression_model",
+    "scope": "frontend",
+    "filename": "frontend_logistic_regression_model.joblib",
+    "path": "D:\\mca_main_projects\\saved_models\\frontend\\frontend_logistic_regression_model.joblib",
+    "algorithm": "Logistic Regression",
+    "size_kb": 511.28,
+    "trainedAt": "2026-01-16T07:39:21.719704+00:00"
+  },
+  {
+    "id": "backend_logistic_regression_model",
+    "name": "backend_logistic_regression_model",
+    "scope": "backend",
+    "filename": "backend_logistic_regression_model.joblib",
+    "path": "D:\\mca_main_projects\\saved_models\\backend\\backend_logistic_regression_model.joblib",
+    "algorithm": "Logistic Regression",
+    "size_kb": 457.56,
+    "trainedAt": "2026-01-05T15:37:20.877596+00:00"
+  }
+]

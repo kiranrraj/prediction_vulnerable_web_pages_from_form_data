@@ -1,0 +1,8 @@
+[2026-01-05 19:57:27] INIT TRAINING | domain=backend | model=all
+[2026-01-05 19:57:27] MASTER PATH: D:\mca_main_projects\datasets\processed\master_backend.csv
+[2026-01-05 19:59:53] TRAINING: Logistic_Regression
+[2026-01-05 21:07:20] [SAVED] Model -> D:\mca_main_projects\saved_models\backend\backend_logistic_regression_model.joblib
+[2026-01-05 21:07:20] TRAINING: Random_Forest
+[2026-01-16 14:13:12] INIT TRAINING | domain=backend | model=all
+[2026-01-16 14:13:12] MASTER PATH: D:\mca_main_projects\datasets\processed\master_backend.csv
+[2026-01-16 14:15:34] TRAINING: Logistic_Regression

@@ -1,0 +1,16 @@
+Pillar,Split,File,Rows,Cols,Count
+BenchmarkJava,-,(all .java),N/A,1,2740
+BigVul,train,(parquet),varies,varies,1
+BigVul,test,(parquet),varies,varies,1
+BigVul,val,(parquet),varies,varies,1
+BigVul,valid,(parquet),varies,varies,1
+CVEFixes,-,CVEFixes.csv,69118424,3,1
+Consolidated,-,code_vulnerabilities.csv,1000,varies,1
+Consolidated,-,hf_vulnerability_dataset.csv,894,varies,1
+Consolidated,-,juice_shop_frontend.csv,5928,varies,1
+Consolidated,-,normalized_all_dataset.csv,192429,varies,1
+Consolidated,-,secure_programming_dpo.jsonl,jsonl,varies,1
+Consolidated,-,train.csv,894,varies,1
+Consolidated,-,vulnerability_dataset.csv,319846,varies,1
+Consolidated,-,webgoat_frontend_labeled.csv,14117,varies,1
+Consolidated,-,XSS_dataset.csv,13686,varies,1

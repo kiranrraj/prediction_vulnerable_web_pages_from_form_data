@@ -1,0 +1,9 @@
+Metric,Value
+Raw_Vulnerable_Added,381610.0
+Raw_Secure_Added,328718.0
+Unique_Vulnerable_Pool,49946.0
+Unique_Secure_Pool,17517.0
+Estimated_Duplicates_Removed_V,331664.0
+Estimated_Duplicates_Removed_S,311201.0
+Unique_Ratio_V,0.13088231440475878
+Unique_Ratio_S,0.05328883724043101
